@@ -1,0 +1,11 @@
+graph LR
+    C1["Commit 1 (Root)"]
+    C2["Commit 2"]
+    C3["Commit 3 (Latest)"]
+    main["branch: main"]
+    HEAD["HEAD"]
+
+    C3 --> C2
+    C2 --> C1
+    main --> C3
+    HEAD --> main

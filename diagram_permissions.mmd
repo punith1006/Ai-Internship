@@ -1,0 +1,15 @@
+graph TD
+    Perms["Permission String: - r w x r - x r - -"]
+
+    Owner["Owner (u) <br> rwx = 4+2+1 = 7"]
+    Group["Group (g) <br> r-x = 4+0+1 = 5"]
+    Others["Others (o) <br> r-- = 4+0+0 = 4"]
+
+    Perms --> Owner
+    Perms --> Group
+    Perms --> Others
+
+    Octal["Octal Form: 754"]
+    Owner --> Octal
+    Group --> Octal
+    Others --> Octal

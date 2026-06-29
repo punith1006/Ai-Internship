@@ -1,0 +1,8 @@
+graph LR
+    Working["Working Directory <br>(Local Files)"]
+    Staging["Staging Area <br>(The Index)"]
+    Repo["Local Repository <br>(Commit History)"]
+
+    Working -->|git add| Staging
+    Staging -->|git commit| Repo
+    Repo -->|git checkout / git restore| Working

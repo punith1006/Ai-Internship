@@ -1,0 +1,23 @@
+graph TD
+    subgraph VM ["Virtual Machine (VM) Structure"]
+        VM_App["Applications"]
+        VM_OS["Guest OS & Kernel"]
+        Hypervisor["Hypervisor (Virtualization)"]
+    end
+
+    subgraph Container ["Container Structure"]
+        Cont_App["Applications & Libraries"]
+        Docker["Container Runtime (Docker/Podman)"]
+    end
+
+    HostKernel["Host OS & Shared Kernel"]
+    PhysicalHW["Physical Hardware (CPU/GPU)"]
+
+    VM_App --> VM_OS
+    VM_OS --> Hypervisor
+    Hypervisor --> HostKernel
+
+    Cont_App --> Docker
+    Docker --> HostKernel
+
+    HostKernel --> PhysicalHW

@@ -1,0 +1,13 @@
+graph TD
+    Commit["Commit Object <br> (Author, Message, Parent)"]
+    TreeRoot["Root Tree <br> (Project Root Folder)"]
+    SubTree["Sub-Tree <br> (src/ folder)"]
+    Blob1["Blob <br> (README.md content)"]
+    Blob2["Blob <br> (app.py content)"]
+    Blob3["Blob <br> (utils.py content)"]
+
+    Commit -->|points to| TreeRoot
+    TreeRoot -->|links file README.md| Blob1
+    TreeRoot -->|links folder src/| SubTree
+    SubTree -->|links file app.py| Blob2
+    SubTree -->|links file utils.py| Blob3

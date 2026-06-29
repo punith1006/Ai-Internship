@@ -1,0 +1,9 @@
+graph TD
+    App["Applications (VS Code, Python, etc.)"]
+    Shell["Shell / Terminal (bash, zsh)"]
+    Kernel["Linux Kernel (Process/Memory Mgmt, Drivers)"]
+    Hardware["Hardware (CPU, RAM, GPU, Storage)"]
+
+    App --> Shell
+    Shell -->|System Calls| Kernel
+    Kernel --> Hardware
